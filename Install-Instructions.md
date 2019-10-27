@@ -30,7 +30,7 @@ This repo and its Wiki contain in- and out-of-realm information for the Megachan
 
   - allocate additional memory (RAM) to the launcher to support the mods by clicking "More Options" at the bottom.  Under "JVM Arguments", locate the portion that looks like `-Xmx2G` (it should be at the beginning of this text field), and change the number to the number of gigabytes of RAM to supply to the client.  For example, `-Xmx8G` allocates 8GB RAM.  4+ GB RAM is recommended.
 
-  - if the launcher is the wrong version (e.g. 1.10.12-forge), under "Version", hit the dropdown and select the option that begins with "release 10.12.2"
+  - if the launcher is the wrong version (e.g. 1.10.12-forge), under "Version", hit the dropdown and select the option that begins with "release 1.12.2"
 
   - Hit "Save".
   
@@ -42,13 +42,7 @@ This repo and its Wiki contain in- and out-of-realm information for the Megachan
 
 ## Optifine
 
-- If you are using OptiFine (https://optifine.net/downloads), download the `.jar` for Minecraft 1.12.2 and run it _after_ completing the Forge installation instructions above.
-
-- In your Minecraft launcher, under "Installations", hover over your Optifine launcher (for release 1.12.2), hit "..." on the right, and click "Edit"
-
-- Under "Version", click the dropdown and select the option that begins with "release 1.12.2-forge"
-
-- You are now running OptiFine with Forge mods!
+- If you are using OptiFine (https://optifine.net/downloads), add it to your `mods/` folder with the other mods.
 
 ## Mods List: 
 
