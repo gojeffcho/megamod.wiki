@@ -26,7 +26,13 @@ This repo and its Wiki contain in- and out-of-realm information for the Megachan
 
 - In the Minecraft launcher, go to "Installations" and look for your forge launcher
 
-  - If it is the wrong version (e.g. 1.10.12-forge), hover over the forge launcher, click the "..." at the right, and click "Edit".  Under "Version", hit the dropdown and select the option that begins with "release 10.12.2", and hit "Save".
+- Hover over the forge launcher, click the "..." at the right, and click "Edit".
+
+  - allocate additional memory (RAM) to the launcher to support the mods by clicking "More Options" at the bottom.  Under "JVM Arguments", locate the portion that looks like `-Xmx2G` (it should be at the beginning of this text field), and change the number to the number of gigabytes of RAM to supply to the client.  For example, `-Xmx8G` allocates 8GB RAM.  4+ GB RAM is recommended.
+
+  - if the launcher is the wrong version (e.g. 1.10.12-forge), under "Version", hit the dropdown and select the option that begins with "release 10.12.2"
+
+  - Hit "Save".
   
 - Hit "Play" on the forge launcher - it must be launched to create the `mods/` folder.
 
@@ -48,3 +54,4 @@ This repo and its Wiki contain in- and out-of-realm information for the Megachan
 
 https://www.curseforge.com/minecraft/mc-mods/baubles  
 https://www.curseforge.com/minecraft/mc-mods/botania
+https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty
