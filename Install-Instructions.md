@@ -20,6 +20,7 @@ This repo and its Wiki contain in- and out-of-realm information for the Megachan
 - Save the directory shown in the pop-up, as this is where you will need to install the mods
   
   - On Mac, it is: `/Users/<username>/Library/Application Support/minecraft`
+  - On Windows, it is: `C:\Users\<username>\AppData\Roaming\.minecraft`
 
 - Select "Install client" and click "OK"
 
