@@ -4,7 +4,10 @@ This is where we'll keep information about the Megachannel Modded Minecraft Real
 **Server**: megachannel.jeffcho.com  
 **Version**: Minecraft 1.12.2  
 **Forge**: Client Install Required  
-*Whitelist Enforced*  
+
+*Server is Whitelist Enforced*  
+*Wiki is locked to contributors*
 
 ### Key Links:
-[[Install Instructions]]
+* [[Install Instructions]]
+* [[Key Locations]]
