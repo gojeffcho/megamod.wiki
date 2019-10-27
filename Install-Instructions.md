@@ -23,7 +23,7 @@ This repo and its Wiki contain in- and out-of-realm information for the Megachan
 
 - Select "Install client" and click "OK"
 
-- Download the mods for the server (list at the end of this guide) and place the `.jar` files in the `mods` directory
+- Download the mods for the server (list at the end of this guide) and place the `.jar` files in the `mods` directory (ensure you get the version for Minecraft 1.12)
 
 - In the Minecraft launcher, go to "Installations" and look for your forge launcher
 
