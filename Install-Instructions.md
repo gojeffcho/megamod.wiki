@@ -47,5 +47,5 @@ This repo and its Wiki contain in- and out-of-realm information for the Megachan
 ## Mods List: 
 
 https://www.curseforge.com/minecraft/mc-mods/baubles  
-https://www.curseforge.com/minecraft/mc-mods/botania
-https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty
+https://www.curseforge.com/minecraft/mc-mods/botania  
+https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty  
